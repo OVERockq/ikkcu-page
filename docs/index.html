@@ -3,74 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5ee">
-  <title>ikkcu · 잌쿠의 작업실</title>
-  <meta name="description" content="잌쿠가 쓴 글, 만든 팟캐스트와 앱, AiKKCU Music의 노래를 한곳에서 만나보세요.">
+  <meta name="theme-color" content="#ffffff">
+  <title>iKKCU Studio</title>
+  <meta name="description" content="잌쿠의 블로그, 개발 프로젝트, 팟캐스트와 음악을 한곳에 모았습니다.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="ikkcu · 잌쿠의 작업실">
-  <meta property="og:description" content="아잌쿠 Make IT부터 TECH도 없는 AI라디오와 AiKKCU Music까지.">
+  <meta property="og:title" content="iKKCU Studio">
+  <meta property="og:description" content="잌쿠가 쓰고 만드는 것들. 블로그, GitHub, 팟캐스트와 음악을 만나보세요.">
   <meta property="og:url" content="https://ikkcu.com/">
   <link rel="canonical" href="https://ikkcu.com/">
   <link rel="icon" type="image/webp" href="./assets/ikkcu.webp">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body id="top">
-  <a class="skip" href="#channels">채널 목록으로 건너뛰기</a>
+  <a class="skip" href="#channels">사이트 목록으로 건너뛰기</a>
   <header class="mast wrap">
-    <a class="brand" href="#top" aria-label="잌쿠 홈"><img src="./assets/ikkcu.webp" width="32" height="31" alt="">ikkcu<span>.</span></a>
-    <nav aria-label="주 메뉴">
-      <a href="#studio">작업실</a>
-      <a href="#channels">채널 둘러보기 <span aria-hidden="true">↘</span></a>
-    </nav>
+    <a class="brand" href="#top" aria-label="iKKCU Studio 홈"><img src="./assets/ikkcu.webp" width="34" height="33" alt="">iKKCU Studio<span>.</span></a>
+    <nav aria-label="주 메뉴"><a href="#channels">사이트 둘러보기</a><a href="#about">소개</a></nav>
   </header>
-
   <main class="wrap">
-    <section class="hero" id="studio" aria-labelledby="studio-title">
+    <section class="hero" aria-labelledby="studio-title">
       <div class="intro">
-        <p class="eyebrow" lang="en"><i aria-hidden="true"></i> Creator studio</p>
-        <h1 id="studio-title">잌쿠의<br> 작업실<span>.</span></h1>
-        <p class="bio">새 기술을 써보고 글을 씁니다. 궁금한 건 라디오에서 이야기하고, 필요한 앱과 듣고 싶은 음악을 직접 만듭니다.</p>
-        <a class="button" href="#channels">채널 둘러보기 <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow">잌쿠의 작업실</p>
+        <h1 id="studio-title">써보고, 만들어보고,<br>이야기를 남깁니다.</h1>
+        <p class="bio">관심 있는 기술은 직접 써보고 글로 정리합니다.<br>필요한 도구를 만들고, 라디오와 음악도 만듭니다.</p>
+        <a class="text-link primary-link" href="#channels">사이트 둘러보기 <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="artwork" role="img" aria-label="잌쿠 캐릭터가 그려진 주홍색 음반 재킷에서 검은 레코드가 반쯤 나와 있다.">
-        <div class="still" aria-hidden="true">
-          <div class="record"><i></i></div>
-          <div class="sleeve">
-            <div class="sleeve-head"><b>ikkcu.</b><span>STUDIO<br>RECORDS</span></div>
-            <img src="./assets/ikkcu.webp" width="336" height="324" alt="">
-            <div class="sleeve-foot"><span>잌쿠의 작업실</span><i></i></div>
-          </div>
-        </div>
-      </div>
+      <div class="hero-artwork"><img src="./assets/studio-hero.png" width="1448" height="1086" fetchpriority="high" alt="노트북, 마이크와 음악 키보드가 놓인 흰색 작업실 일러스트"></div>
     </section>
-
-    <section class="channels" id="channels" aria-labelledby="channel-title">
-      <h2 id="channel-title">활동 채널<span>.</span></h2>
+    <section class="channels" id="channels" aria-labelledby="channels-title">
+      <div class="section-heading"><h2 id="channels-title">이곳에서 만나요</h2><p>글, 도구, 라디오, 음악.</p></div>
       <div class="directory">
-        <a class="channel" href="https://make1solve.tistory.com/">
-          <div class="tile tile-blog" aria-hidden="true"><div class="paper"><b>Make IT</b><img src="./assets/blog.webp" width="260" height="390" alt=""></div></div>
-          <div class="channel-info"><span class="type" lang="en">Blog</span><h3>블로그</h3><p>아잌쿠 Make IT에서 읽는 기술 리뷰와 직접 써본 도구 이야기.</p></div>
-          <span class="go">글 읽기 <i aria-hidden="true">↗</i></span>
-        </a>
-        <a class="channel" href="https://podcasts.apple.com/kr/podcast/잌쿠의-tech도-없는-ai라디오/id6842495735">
-          <div class="tile tile-radio" aria-hidden="true"><span class="wave"></span><img src="./assets/radio.webp" width="360" height="360" alt=""></div>
-          <div class="channel-info"><span class="type" lang="en">Podcast</span><h3>팟캐스트</h3><p>출퇴근길에 듣는 ‘잌쿠의 TECH도 없는 AI라디오’.</p></div>
-          <span class="go">방송 듣기 <i aria-hidden="true">↗</i></span>
-        </a>
-        <a class="channel" href="https://github.com/OVERockq">
-          <div class="tile tile-app" aria-hidden="true"><span class="window"><b>● ● ●</b><span>&lt;/&gt;</span></span><img src="./assets/aikkcu99.webp" width="320" height="320" alt=""></div>
-          <div class="channel-info"><span class="type" lang="en">Apps</span><h3>앱 개발</h3><p>직접 만든 도구와 개발 프로젝트를 GitHub에 모았습니다.</p></div>
-          <span class="go">프로젝트 보기 <i aria-hidden="true">↗</i></span>
-        </a>
-        <a class="channel" href="https://www.aimchart.co.kr/creator/6e16ab18-7c51-4ed5-8018-a2bf9b0d6963">
-          <div class="tile tile-music" aria-hidden="true"><span class="mini-record"></span><img src="./assets/december.webp" width="420" height="420" alt=""></div>
-          <div class="channel-info"><span class="type" lang="en">Music</span><h3>음악</h3><p>겨울 발라드부터 힙합까지, AiKKCU Music이 만든 노래들.</p></div>
-          <span class="go">음악 듣기 <i aria-hidden="true">↗</i></span>
-        </a>
+        <a href="https://make1solve.tistory.com/" class="project product-blog"><div class="project-image blog-image"><img src="./assets/blog.webp" width="260" height="390" loading="lazy" alt="아잌쿠 Make IT 블로그 이미지"></div><div class="project-meta"><span>블로그</span></div><h3>아잌쿠 Make IT <span aria-hidden="true">↗</span></h3><p>직접 써본 프로그램과 기기, 개발하며 알게 된 것들을 기록합니다.</p><span class="text-link">블로그 방문 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://github.com/OVERockq" class="project product-development"><div class="project-image app-image"><img src="./assets/aikkcu99.webp" width="320" height="320" loading="lazy" alt="잌쿠의 개발 채널 캐릭터"></div><div class="project-meta"><span>앱 &amp; 도구</span></div><h3>GitHub <span aria-hidden="true">↗</span></h3><p>필요해서 만든 도구와 개발 중인 프로젝트를 모아둡니다.</p><span class="text-link">GitHub 방문 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://podcasts.apple.com/kr/podcast/잌쿠의-tech도-없는-ai라디오/id6842495735" class="project product-radio"><div class="project-image radio-image"><img src="./assets/radio.webp" width="360" height="360" loading="lazy" alt="잌쿠의 TECH도 없는 AI라디오 커버"></div><div class="project-meta"><span>팟캐스트</span></div><h3>TECH도 없는 AI라디오 <span aria-hidden="true">↗</span></h3><p>궁금한 기술 이야기를 나눕니다. 출퇴근길이나 잠깐 쉴 때 들어보세요.</p><span class="text-link">라디오 듣기 <span aria-hidden="true">↗</span></span></a>
+        <a href="https://www.aimchart.co.kr/creator/6e16ab18-7c51-4ed5-8018-a2bf9b0d6963" class="project product-music"><div class="project-image music-image"><img src="./assets/december.webp" width="420" height="420" loading="lazy" alt="AiKKCU Music의 음악 커버"></div><div class="project-meta"><span>음악</span></div><h3>AiKKCU Music <span aria-hidden="true">↗</span></h3><p>발라드부터 힙합까지, 듣고 싶어서 만든 노래들을 올립니다.</p><span class="text-link">음악 듣기 <span aria-hidden="true">↗</span></span></a>
       </div>
     </section>
+    <section class="about" id="about" aria-labelledby="about-title"><h2 id="about-title">안녕하세요, 잌쿠입니다.</h2><div><p>새로운 프로그램을 써보고, 필요한 걸 직접 만드는 일을 좋아합니다. 이곳에는 제가 글을 쓰고 작업을 올리는 사이트들을 모았습니다.</p></div></section>
   </main>
-  <footer class="wrap"><small>© ikkcu</small><a href="#top">맨 위로 <span aria-hidden="true">↑</span></a></footer>
+  <footer class="wrap"><small>© iKKCU Studio</small><a href="#top">맨 위로 ↑</a></footer>
 </body>
 </html>
